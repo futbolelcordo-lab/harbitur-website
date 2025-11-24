@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARBİ TUR - Gezginlerin Gerçek Adresi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <style>
+        /* ÖZEL TASARIM AYARLARI */
+        :root {
+            --ana-renk: #0d2e4e; /* Lacivert */
+            --vurgu-renk: #ff6600; /* Turuncu */
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        /* Navbar (Menü) */
+        .navbar {
+            background-color: var(--ana-renk);
+        }
+        .navbar-brand span {
+            color: var(--vurgu-renk);
+        }
+        .nav-link {
+            color: white !important;
+            margin-right: 15px;
+        }
+        .nav-link:hover {
+            color: var(--vurgu-renk) !important;
+        }
+
+        /* Hero Bölümü (Büyük Giriş Resmi) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .btn-harbi {
+            background-color: var(--vurgu-renk);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            transition: 0.3s;
+        }
+        .btn-harbi:hover {
+            background-color: #cc5200;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Tur Kartları */
+        .card {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .price-tag {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--vurgu-renk);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--ana-renk);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#">HARBİ<span>TUR</span></a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Turlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-light px-4" style="border-radius:20px;" href="#contact">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container">
+            <h1 class="display-3 mb-3">Sadece Gezme, <span style="color:var(--vurgu-renk)">Yaşa!</span></h1>
+            <p class="lead mb-4">Türkiye'nin en samimi, en harbi turizm acentasıyla yola çıkmaya hazır mısın?</p>
+            <a href="#tours" class="btn btn-harbi btn-lg">Turlarımızı Keşfet</a>
+        </div>
+    </header>
+
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3 style="color:var(--ana-renk)">✈️ Konforlu Ulaşım</h3>
+                    <p>Son model araçlarla güvenli seyahat.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 style="color:var(--ana-renk)">🏨 Seçkin Oteller</h3>
+                    <p>Sadece en iyi puanlı otellerde konaklama.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 style="color:var(--ana-renk)">🛡️ Profesyonel Rehber</h3>
+                    <p>Kokartlı rehberler eşliğinde kültür turları.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tours" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color:var(--ana-renk)">Popüler Rotalarımız</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <span class="price-tag">₺3.500</span>
+                        <img src="https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Kapadokya">
+                        <div class="card-body">
+                            <h5 class="card-title">Büyülü Kapadokya Turu</h5>
+                            <p class="card-text">2 Gece 3 Gün - Balon turu dahil, peri bacalarının eşsiz manzarası.</p>
+                            <a href="#" class="btn btn-harbi w-100">İncele</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <span class="price-tag">₺4.200</span>
+                        <img src="
